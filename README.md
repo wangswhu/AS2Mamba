@@ -95,7 +95,7 @@ If you find this code useful, please cite our paper:
 
 ```bibtex
 @article{wang2026dcmarb,
-  title   = {DCMArb: Decoupled-Collaborative Mamba for Arbitrary-scale Hyperspectral Super-resolution},
+  title   = {{DCMArb}: Decoupled-Collaborative {Mamba} for Arbitrary-scale Hyperspectral Super-resolution},
   author  = {Wang, Shuo and Wang, Mi and Wang, Jiaming and Zhang, Zhenbei},
   journal = {ISPRS Journal of Photogrammetry and Remote Sensing},
   volume  = {239},
